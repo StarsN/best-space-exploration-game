@@ -1,0 +1,46 @@
+/* game.css — one clear job: the page chrome around the canvas.
+   The game itself is drawn on the canvas; this only centers it on a
+   desktop browser window and keeps the page dark so the art reads. */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #04060c;
+  color: #dfe9f5;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+canvas {
+  display: block;
+  width: 1280px;
+  height: 800px;
+  max-width: 100vw;
+  max-height: 100vh;
+  background: #05080f;
+  border: 1px solid #22344d;
+  cursor: crosshair;
+}
+
+#shot-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.noscript {
+  color: #ff9d9d;
+  font-size: 15px;
+}
